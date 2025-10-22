@@ -1,0 +1,14 @@
+C:\Users\cruze\MiCalculadora\bin\Debug\net8.0\MiCalculadora.exe
+C:\Users\cruze\MiCalculadora\bin\Debug\net8.0\MiCalculadora.deps.json
+C:\Users\cruze\MiCalculadora\bin\Debug\net8.0\MiCalculadora.runtimeconfig.json
+C:\Users\cruze\MiCalculadora\bin\Debug\net8.0\MiCalculadora.dll
+C:\Users\cruze\MiCalculadora\bin\Debug\net8.0\MiCalculadora.pdb
+C:\Users\cruze\MiCalculadora\obj\Debug\net8.0\MiCalculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cruze\MiCalculadora\obj\Debug\net8.0\MiCalculadora.AssemblyInfoInputs.cache
+C:\Users\cruze\MiCalculadora\obj\Debug\net8.0\MiCalculadora.AssemblyInfo.cs
+C:\Users\cruze\MiCalculadora\obj\Debug\net8.0\MiCalculadora.csproj.CoreCompileInputs.cache
+C:\Users\cruze\MiCalculadora\obj\Debug\net8.0\MiCalculadora.dll
+C:\Users\cruze\MiCalculadora\obj\Debug\net8.0\refint\MiCalculadora.dll
+C:\Users\cruze\MiCalculadora\obj\Debug\net8.0\MiCalculadora.pdb
+C:\Users\cruze\MiCalculadora\obj\Debug\net8.0\MiCalculadora.genruntimeconfig.cache
+C:\Users\cruze\MiCalculadora\obj\Debug\net8.0\ref\MiCalculadora.dll
